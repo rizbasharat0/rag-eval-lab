@@ -1,0 +1,26 @@
+{"question": "How quickly does leadership need to be notified during a total outage?", "source": "incident-response.md", "evidence": "page the VP of Engineering within 10 minutes"}
+{"question": "How do I open an incident?", "source": "incident-response.md", "evidence": "typing /incident in the #ops Slack channel"}
+{"question": "How often should status page updates go out for the most severe incidents?", "source": "incident-response.md", "evidence": "every 30 minutes for SEV1"}
+{"question": "Should I revert code or disable the feature flag first?", "source": "incident-response.md", "evidence": "Feature flags should be turned off before code is reverted"}
+{"question": "What is the deadline for publishing a postmortem?", "source": "incident-response.md", "evidence": "published within five business days"}
+{"question": "Where are follow-up tasks from postmortems tracked?", "source": "incident-response.md", "evidence": "RELIABILITY Jira project"}
+{"question": "When does the on-call shift change hands?", "source": "on-call.md", "evidence": "hands over every Monday at 10:00 Pakistan time"}
+{"question": "What happens if the primary engineer ignores a page?", "source": "on-call.md", "evidence": "escalates to the secondary"}
+{"question": "What extra time off do I get after a weekend page?", "source": "on-call.md", "evidence": "one day of time off in lieu"}
+{"question": "What should be done about alerts that fire often but need no action?", "source": "on-call.md", "evidence": "must be tuned or deleted"}
+{"question": "What percentage of traffic does a new production release initially get?", "source": "deployments.md", "evidence": "5 percent of traffic for 15 minutes"}
+{"question": "What makes a release get aborted automatically?", "source": "deployments.md", "evidence": "exceeds the baseline by more than 1 percentage point"}
+{"question": "Can I ship to production on Friday evening?", "source": "deployments.md", "evidence": "no production deploy after 16:00 on Fridays"}
+{"question": "How should I remove a column from a big table safely?", "source": "deployments.md", "evidence": "expand and contract pattern"}
+{"question": "How long does reverting to the previous image take?", "source": "deployments.md", "evidence": "about four minutes"}
+{"question": "Which percentiles are used for latency on dashboards?", "source": "monitoring.md", "evidence": "95th and 99th percentile"}
+{"question": "What availability target does checkout have?", "source": "monitoring.md", "evidence": "99.95 percent"}
+{"question": "What happens when a service burns too much error budget?", "source": "monitoring.md", "evidence": "feature work on that service pauses"}
+{"question": "Which clauses are required for queries on shared dashboards?", "source": "monitoring.md", "evidence": "must use a SINCE clause and a FACET on appName"}
+{"question": "How do we keep phone numbers out of logs?", "source": "monitoring.md", "evidence": "must be masked before logs leave the service"}
+{"question": "How many years do we keep order data?", "source": "data-retention.md", "evidence": "retained for seven years"}
+{"question": "What is the maximum data loss window for the main databases?", "source": "data-retention.md", "evidence": "recovery point objective of five minutes"}
+{"question": "How often do we practice restoring from backup?", "source": "data-retention.md", "evidence": "A restore drill runs every quarter"}
+{"question": "How long do production credentials last?", "source": "security.md", "evidence": "expires after eight hours"}
+{"question": "What is the patch deadline for a critical CVE in a library?", "source": "security.md", "evidence": "Critical vulnerabilities must be patched within 7 days"}
+{"question": "How often are database passwords changed?", "source": "security.md", "evidence": "rotate every 90 days"}
